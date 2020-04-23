@@ -61,6 +61,7 @@ The script expects a very particular description to be given to a company's shar
   * There can be any number of spaces before or after the number, e.g, "name   # " works just fine even if the number of spaces is different between certificates.
 
 **TIP:** Instead of tediously setting the description for all ten shares of a company, do it for the presidency and a normal share and then just copy-paste the normal shares.
+
 **WARNING:** Many 18xx mods use cards as shares, which stack together. If you right click a stack, you'll be setting the description of the stack but NOT the shares inside it. Worse, the script will think the stack itself is a single share if it has the right description. Take your shares out of the stack, give them the description, then put them back.
 
 ## 4. Opening the code.
