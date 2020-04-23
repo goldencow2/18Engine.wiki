@@ -2,7 +2,7 @@
 I've tried to make this process as quick and painless as Tabletop Simulator allows, while maintaining the flexibility to handle a wide variety of 18xx games. 
 
 ## Getting Started
-* You can click HERE for an overview of the system and a worked example of adding scripting to 1830.
+* You can click HERE for an overview of the system and a worked example of adding scripting to 1889.
 * A full list of features, with examples, can be found HERE.
 * If you have a question about how to implement certain aspect of 18xx games, try THIS PAGE.
 
