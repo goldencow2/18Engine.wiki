@@ -51,8 +51,16 @@ Same thing, a money label that can be any object. I've made it nice and big.
 
 **This step is important, and easy to screw up.**
 
-The script expects a very particular description to be given to a company's shares. For each share, right click it and set it's **description** _(not its name!)_ field according to the format name#, as shown in the image above.
+The script expects a very particular description to be given to a company's share certificates. For each certificate, right click it and set it's **description** _(not its name!)_ field according to the format name#, as shown in the image above.
 * 'name' can be anything. Typically you'd use the company's acronym. 
   * **Make sure to write down the name you chose.** You'll have to supply it to the script later.
-* The # can be either the # of shares the certificate represents _(e.g, 1 or 2)_ or the percentage of shares the certificate represents _(e.g, 10 or 20)_. In this example I've gone with percentage. 
-  * Each choose differently 
+  * **Avoid duplicate names.** If two companies use the same name, they will pay money for each others' shares.
+  * **Be careful of descriptions on other objects.** The script will assume any object with the right description is a share. If the mod has, for example, added descriptions to the charters or tokens then you'll need to remove them or tread very carefully.
+* The # can be either the # of shares the certificate represents _(e.g, 1 or 2)_ or the percentage of shares the certificate represents _(e.g, 10, 20, 5, 40)_. In this example I've gone with percentage. 
+  * You can choose differently for each company _(though this will mean more work on your part later)_, but all shares of a single company must follow the same format.
+  * There can be any number of spaces before or after the number, e.g, "name   # " works just fine even if the number of spaces is different between certificates.
+
+**TIP:** Instead of tediously setting the description for all ten shares of a company, do it for the presidency and a normal share and then just copy-paste the normal shares.
+**WARNING:** Many 18xx mods use cards as shares, which stack together. If you right click a stack, you'll be setting the description of the stack but NOT the shares inside it. Worse, the script will think the stack itself is a single share if it has the right description. Take your shares out of the stack, give them the description, then put them back.
+
+## 4. Opening the code.
