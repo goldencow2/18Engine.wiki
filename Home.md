@@ -9,4 +9,4 @@ I've tried to make this process as quick and painless as Tabletop Simulator allo
 
 
 ## Bugs, Comments, or Suggestions.
-If you run into bugs or have suggestions, you can post them in the Issues tab up top. If you provide a copy of your save (typically found in \Documents\My Games\Tabletop Simulator\Saves) then it'd help me help everyone.
+If you run into bugs or have suggestions, you can post them in the Issues tab up top. If you provide a copy of your save _(typically found in \Documents\My Games\Tabletop Simulator\Saves)_ then it'd help me help everyone.
