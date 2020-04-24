@@ -86,6 +86,7 @@ Each object in your game has a **GUID**, or "globally unique identifier". The sc
 Luckily, this is incredibly simple. Right click the object, hover down to Scripting, and click on the "GUID" option. This will copy the object's GUID to your clipboard and you can paste it with ctrl+v or whatever paste is in your text editor.
 
 **WARNING:** If you delete an object and spawn a new one, the new one will have a different GUID even if it's identical in all other respects. On the other hand, modifying the object in any other way _(changing it's color, position, image, etc.)_ is safe and will do nothing to its GUID. 
+
 **WARNING:** Don't keep your charters in bags. Objects inside bags/stacks/decks don't actually "exist" in TTS, and the script will fail to find them even if you supply the correct GUID.
 
 Once you are ready to code, save your mod to save all of your objects.
