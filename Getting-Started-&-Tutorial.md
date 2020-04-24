@@ -51,9 +51,9 @@ Same thing, a money label that can be any object. I've made it nice and big.
 
 **This step is important, and easy to screw up.**
 
-The script expects a very particular description to be given to a company's share certificates. For each certificate, right click it and set it's **description** _(not its name!)_ field according to the format name#, as shown in the image above.
+The script expects a very particular description to be given to a company's share certificates. For each certificate, right click it and set it's **description** _(not its name!)_ field according to the format `name#`, as shown in the image above.
 * 'name' can be anything. Typically you'd use the company's acronym. 
-  * **Make sure to write down the name you chose.** You'll have to supply it to the script later.
+  * **Make sure to write down the name you chose.** You'll have to supply it to the script later. Careful, it's case-sensitive.
   * **Avoid duplicate names.** If two companies use the same name, they will pay money for each others' shares.
   * **Be careful of descriptions on other objects.** The script will assume any object with the right description is a share. If the mod has, for example, added descriptions to the charters or tokens then you'll need to remove them or tread very carefully.
 * The # can be either the # of shares the certificate represents _(e.g, 1 or 2)_ or the percentage of shares the certificate represents _(e.g, 10, 20, 5, 40)_. In this example I've gone with percentage. 
@@ -64,4 +64,48 @@ The script expects a very particular description to be given to a company's shar
 
 **WARNING:** Many 18xx mods use cards as shares, which stack together. If you right click a stack, you'll be setting the description of the stack but NOT the shares inside it. Worse, the script will think the stack itself is a single share if it has the right description. Take your shares out of the stack, give them the description, then put them back.
 
-## 4. Opening the code.
+## 4. Set-up your Private Companies
+![](https://i.imgur.com/cAJFMDc.jpg)
+
+If your game has private companies, setting them up is very similar to setting up the shares. Each private company needs the description `Private#` . "Private" must be spelled exactly like this, with the upper-case 'P', and # is the amount of revenue the private company pays _(see HERE if your private companies pay out changing amounts during the game)_.
+
+You will also need to spawn an object to hold a button -- the button that will tell the script to give everyone money for their private companies when it is pressed. Here I'll use this checker.
+
+## 5. GUIDs and Scripting Zones
+One last thing to familiarize yourself with before opening the code are GUIDs and scripting zones.
+
+### GUIDs
+
+![](https://i.imgur.com/vgb9yKD.jpg)
+
+Each object in your game has a **GUID**, or "globally unique identifier". The script will require you to find and copy the GUIDs of some of your objects and paste them in where prompted _(which values you need and where to paste them will be explained in more detail below)_. 
+
+Luckily, this is incredibly simple. Right click the object, hover down to Scripting, and click on the "GUID" option. This will copy the object's GUID to your clipboard and you can paste it with ctrl+v or whatever paste is in your text editor.
+
+**WARNING:** If you delete an object and spawn a new one, the new one will have a different GUID even if it's identical in all other respects. On the other hand, modifying the object in any other way _(changing it's color, position, image, sticking it into a bag, pulling it out, etc.)_ is safe and will do nothing to its GUID. 
+
+Once you are ready to code, saving your mod will also save all the GUID of all of your objects.
+
+### Scripting Zones
+
+![](https://i.imgur.com/PegDZC0.jpg)
+
+In order to actually pay dividends to the right player or company, the script needs to know where the shares are located. Players have a hand and companies have their charters, but for most games the script needs to know where the bank pool and/or the initial offering are. In this 1889 example, shares in the bank pool pay dividends to the companies so the script needs to know where the bank pool is. If your game doesn't need to pay money to the bank pool or initial offering shares, **this step is optional**.
+
+**Scripting Zones** are a way of telling scripts where objects are. Using the Zone tool, select the Scripting option and draw a box encompassing the desired area _(in this picture, the bank pool)_. 
+* If you can't get the shape right, don't worry: You can use the Gizmo tool to change a zone's position and dimensions after the fact. 
+* Getting the GUID of a scripting zone can be tricky. 
+
+
+## 6. Opening the code.
+Before you go any further, save your mod. If you've followed the above steps then the only thing you'll need to change now is the code. 
+
+Open up Global.-1.ttslua in the text editor of your choice _(or, better yet, make sure you've got the latest version by copy-pasting from [HERE](https://github.com/goldencow2/18Engine/blob/master/Global.-1.ttslua))_.
+
+Let's examine this from top-to-bottom. 
+* The first line teaches you about comments. Any line proceeded by `--` will be **entirely ignored** by the script. Feel free to delete these lines, keep them in, or add your own.
+* The second line is advertising. It'd be nice if you left that in.
+* The third line begins with `USE_SAVES = false`. We'll go over this at the end, when you're ready to publish, but until then leave it at 'false'.
+
+## 6. Changing the game options.
+Every 18xx game has unique quirks. 18Engine provides default values for 
