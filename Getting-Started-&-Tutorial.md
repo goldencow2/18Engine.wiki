@@ -55,6 +55,7 @@ The script expects a very particular description to be given to a company's shar
 * 'name' can be anything. Typically you'd use the company's acronym. 
   * **Make sure to write down the name you chose.** You'll have to supply it to the script later. Careful, it's case-sensitive.
   * **Avoid duplicate names.** If two companies use the same name, they will pay money for each others' shares.
+  * **Avoid names that are a subset of other names**. For example, if you abbreviate a New York company as NY and a New York Central company as NYC then the script can't tell the difference between the two. _(This issue will be fixed in a future release but not at the time of this writing)_
   * **Be careful of descriptions on other objects.** The script will assume any object with the right description is a share. If the mod has, for example, added descriptions to the charters or tokens then you'll need to remove them or tread very carefully.
 * The # can be either the # of shares the certificate represents _(e.g, 1 or 2)_ or the percentage of shares the certificate represents _(e.g, 10, 20, 5, 40)_. In this example I've gone with percentage. 
   * You can choose differently for each company _(though this will mean more work on your part later)_, but all shares of a single company must follow the same format.
@@ -69,7 +70,7 @@ The script expects a very particular description to be given to a company's shar
 
 If your game has private companies, setting them up is very similar to setting up the shares. Each private company needs the description `Private#` . "Private" must be spelled exactly like this, with the upper-case 'P', and # is the amount of revenue the private company pays _(see HERE if your private companies pay out changing amounts during the game)_.
 
-You will also need to spawn an object to hold a button -- the button that will tell the script to give everyone money for their private companies when it is pressed. Here I'll use this checker.
+You will also need to spawn an object to hold a button -- the button that will tell the script to give everyone money for their private companies when it is pressed. Here, I'll use this checker.
 
 ## 5. GUIDs and Scripting Zones
 One last thing to familiarize yourself with before opening the code are GUIDs and scripting zones.
@@ -82,22 +83,25 @@ Each object in your game has a **GUID**, or "globally unique identifier". The sc
 
 Luckily, this is incredibly simple. Right click the object, hover down to Scripting, and click on the "GUID" option. This will copy the object's GUID to your clipboard and you can paste it with ctrl+v or whatever paste is in your text editor.
 
-**WARNING:** If you delete an object and spawn a new one, the new one will have a different GUID even if it's identical in all other respects. On the other hand, modifying the object in any other way _(changing it's color, position, image, sticking it into a bag, pulling it out, etc.)_ is safe and will do nothing to its GUID. 
+**WARNING:** If you delete an object and spawn a new one, the new one will have a different GUID even if it's identical in all other respects. On the other hand, modifying the object in any other way _(changing it's color, position, image, etc.)_ is safe and will do nothing to its GUID. 
+**WARNING:** Don't keep your charters in bags. Objects inside bags/stacks/decks don't actually "exist" in TTS, and the script will fail to find them even if you supply the correct GUID.
 
-Once you are ready to code, saving your mod will also save all the GUID of all of your objects.
+Once you are ready to code, save your mod to save all of your objects.
 
 ### Scripting Zones
 
 ![](https://i.imgur.com/PegDZC0.jpg)
 
-In order to actually pay dividends to the right player or company, the script needs to know where the shares are located. Players have a hand and companies have their charters, but for most games the script needs to know where the bank pool and/or the initial offering are. In this 1889 example, shares in the bank pool pay dividends to the companies so the script needs to know where the bank pool is. If your game doesn't need to pay money to the bank pool or initial offering shares, **this step is optional**.
+In order to actually pay dividends to the right player or company, the script needs to know where the shares are located. Players have a hand and companies have their charters, but for most games the script needs to know where the bank pool and/or the initial offering are. In this 1889 example, shares in the bank pool pay dividends to the companies so the script needs to know where the bank pool is. 
+* If your game doesn't need to pay money to the bank pool or initial offering shares, **this step is optional**.
 
 **Scripting Zones** are a way of telling scripts where objects are. Using the Zone tool, select the Scripting option and draw a box encompassing the desired area _(in this picture, the bank pool)_. 
 * If you can't get the shape right, don't worry: You can use the Gizmo tool to change a zone's position and dimensions after the fact. 
-* Getting the GUID of a scripting zone can be tricky. 
+* Any object even barely touching the zone will be considered inside of it. Make your zone large enough to account for a messy display of shares, but small enough that it doesn't mix with other zones, the player's hand zones, or the charters. A share that is counted in more than one zone will pay dividends twice.
+* Getting the GUID of a scripting zone can be tricky. Select the Zone tool and the Scripting option to make all the zones visible, then right click a scripting zone to copy its GUID _(no menu will pop up; it'll just copy instantly and tell you so)_. 
+* **WARNING:** Left-clicking a zone with the Zone tool open will delete it, because TTS is dumb and stupid. If you create a new zone, it will have a different GUID.
 
-
-## 6. Opening the code.
+## 6. Opening the Code.
 Before you go any further, save your mod. If you've followed the above steps then the only thing you'll need to change now is the code. 
 
 Open up Global.-1.ttslua in the text editor of your choice _(or, better yet, make sure you've got the latest version by copy-pasting from [HERE](https://github.com/goldencow2/18Engine/blob/master/Global.-1.ttslua))_.
@@ -107,5 +111,182 @@ Let's examine this from top-to-bottom.
 * The second line is advertising. It'd be nice if you left that in.
 * The third line begins with `USE_SAVES = false`. We'll go over this at the end, when you're ready to publish, but until then leave it at 'false'.
 
-## 6. Changing the game options.
-Every 18xx game has unique quirks. 18Engine provides default values for 
+## 7. Changing the Game Options
+Every 18xx game has unique quirks, so you'll have to manually enter your game options. There are many options you can set; see a full list HERE _(note: WIP. Scroll down to the default values to see the current options)_. 18Engine will provide a default value for anything you don't explicitly list.
+
+You'll need to enter your options in the gameOptions table:
+```
+gameOptions = {
+
+}
+```
+For 1889, our options will look like this:
+```
+gameOptions = {
+    BANK_SIZE = 7000,
+    TRANSACTION_LOG_GUID = '062af2',
+    MONEY_SYMBOL = '円',
+    MONEY_SYMBOL_POSITION = 'end',
+    BANK_POOL_SHARES_PAY_COMPANY = true,
+    BANK_POOL_ZONE_GUID = '2152a7',
+    SHARE_DESCRIPTIONS_ARE_PERCENTAGE = true, 
+    USE_PRIVATES = true,
+}
+```
+Before I give a brief overview of what these options are, a word needs to be mentioned about formatting. When adding your options to the table, there are a few simple rules you need to follow for the script to work:
+* Keep your options within the curly braces: `{ }`
+* Make sure each option ends with a comma: `,` It's good practice to end even the last option with a comma in case you decide to add more later.
+* All options should be written as "option name equals value". Always use an equal sign, always provide a value, and always make sure you've spelled the option correctly _(including capitalization)_.
+* If an option's value is a simple number, true, or false, then type it directly. All other values must be enclosed in quotation marks, `' '` or `" "`. Most notably this includes GUIDs, even if that GUID is a bunch of numbers.
+
+Other than that, Lua is very forgiving on spacing and indentation. Both of the following are valid, for example.
+```
+gameOptions = {BANK_SIZE=7000,TRANSACTION_LOG_GUID='062af2',MONEY_SYMBOL='円',MONEY_SYMBOL_POSITION='end', BANK_POOL_SHARES_PAY_COMPANY=true,BANK_POOL_ZONE_GUID='2152a7',SHARE_DESCRIPTIONS_ARE_PERCENTAGE=true,USE_PRIVATES=true,}
+```
+```
+gameOptions = {
+    BANK_SIZE = 7000,
+
+    TRANSACTION_LOG_GUID = '062af2',
+
+    MONEY_SYMBOL = '円',
+    MONEY_SYMBOL_POSITION = 'end',
+
+    BANK_POOL_SHARES_PAY_COMPANY = true,
+    BANK_POOL_ZONE_GUID = '2152a7',
+
+    SHARE_DESCRIPTIONS_ARE_PERCENTAGE = true, 
+
+    USE_PRIVATES = true,
+}
+```
+Here is a brief overview of the options we used. Again, a full list of options, their description, and default values can be found HERE. Advanced examples of combining options to do things unique to certain 18xx games can be found HERE.
+* `BANK_SIZE` is how much money is included in the bank. If your game has an unlimited bank, then this line should be omitted..
+* `TRANSACTION_LOG_GUID` is the GUID of the notecard we spawned to be our transaction log. If you decide not to use one, this line should be omitted.
+* `MONEY_SYMBOL` is a cosmetic option for all of your money displays. If you don't want one, omit the line or set it to a blank quote `''`.
+* `MONEY_SYMBOL_POSITION` puts the money symbol at the end of the number of `'end'` is the value, or at the front if anything else is given.
+* `BANK_POOL_SHARES_PAY_COMPANY` means a company should pay dividends to itself for shares it has in the bank pool. Corresponding options include `IPO_SHARES_PAY_COMPANY` and `CHARTER_SHARES_PAY_COMPANY`. All of these are false by default so we've omitted the ones that don't apply.
+* `BANK_POOL_ZONE_GUID` is the GUID of the scripting zone we created earlier. If the previous option is true, then this option must be set as well. Correspondingly, use `IPO_ZONE_GUID` for the initial offering. There is no option for charter shares, as the script will always require you to supply the charter GUIDs in the next step. 
+* `SHARE_DESCRIPTIONS_ARE_PERCENTAGE` means the script will expect the number in each certificate's description to be its percentage of the company. If this line is omitted or set to false, the number will represent the total number of shares printed on the certificate.
+* `USE_PRIVATES` should be set to true if your game has private companies. If your game has no private companies, this line can be omitted.
+
+## 8. Game Entities: Other Actors
+Below the gameOptions table you'll find a larger table named gameEntities. The gameEntities table has three tables inside of it: OTHER_ACTORS, for setting options related to the bank and privates; COMPANIES, for setting options related to the individual companies; and PLAYERS, for setting options related to the individual players.
+
+Let's set up the first of these tables, the OTHER_ACTORS.
+```
+gameEntities = {
+    OTHER_ACTORS = {
+            ['BANK'] = {
+                moneyLabelGUID = '5d45b4',
+            },
+            ['PRIVATES'] = {
+                payPrivatesButtonGUID = '8be23e'
+            },
+
+    }, --code continues below
+```
+As of this writing, there are only two options you can set here and depending on the game you might not need to set them. 
+* In `moneyLabelGUID` you should paste the GUID of the object you chose as your bank's money display. If you don't have one, this line can be left as `''`.
+* In `payPrivatesButtonGUID` you should paste the GUID of the object you chose as your button to pay out the private companies _(in this case, that checker I spawned)_. Like above, this is only necessary if USE_PRIVATES is true.
+
+## 9. Game Entities: Companies
+This is what you'll see in the next table:
+```
+}, COMPANIES = {
+            ['Example Company'] = {
+                inputCounterGUID = '',
+                moneyLabelGUID = '',
+                charterGUID = '',
+            },
+
+            ['Example Company2'] = {
+                inputCounterGUID = '',
+                moneyLabelGUID = '',
+                charterGUID = '',
+            },
+
+            --- etc.
+
+    },
+```
+And here it is with two of the 1889 companies added:
+```
+}, COMPANIES = {
+            ['Tosa Kuroshio'] = {
+                inputCounterGUID = 'bd5241',
+                moneyLabelGUID = '41571c',
+                charterGUID = '70bebc',
+            },
+
+            ['Sanuki'] = {
+                inputCounterGUID = '192292',
+                moneyLabelGUID = '272241',
+                charterGUID = '07cac3',
+            },
+    },
+```
+Each company follows the same format. Copy and paste the example given for each company in your game _(don't forget the commas!)_. 
+
+Each company has four **mandatory** values that you must supply:
+* The name, placed between quotes inside the brackets `['Company Name']`. **This should be the exact name you put in the description of your share certificates.** This is also the name printed to chat and the transaction log when the company does things.
+* The `inputCounterGUID`, which is the GUID of the counter object you spawned for that company.
+* The `moneyLabelGUID`, which is the GUID of the object you chose to display the company's money.
+* The `charterGUID`, which is the GUID of the company's charter.
+
+Make sure to delete the example companies, or the script will yell at you for not providing their mandatory values.
+
+Companies can be given additional options or override the global gameOptions on an individual basis. For example 
+```
+            ['Sanuki'] = {
+                inputCounterGUID = '192292',
+                moneyLabelGUID = '272241',
+                charterGUID = '07cac3',
+                BANK_POOL_SHARES_PAY_COMPANY = false
+                shareDescription = 'San'
+            },
+```
+would mean the Sanuki company wouldn't pay itself dividends for bank pool shares and the script will look for the word 'San' in its shares instead of defaulting to the name, 'Sanuki'.
+
+See HERE for a full explanation and list of options.
+
+## 10. Game Entities: Players
+This is essentially the same as the previous step.
+```
+    }, PLAYERS = {
+            ['Red'] = {
+                inputCounterGUID = '',
+                moneyLabelGUID = '',
+            },
+
+            ['White'] = {
+                inputCounterGUID = '',
+                moneyLabelGUID = '',
+            },
+
+            --- etc.
+```
+The `inputCounterGUID` and `moneyLabelGUID` are **mandatory** values just as above.
+
+The name between the brackets `[' ']` must be the default name given to the seat by Tabletop Simulator. The full list of colors is [HERE](https://api.tabletopsimulator.com/player-color/) or can be found by hovering over the color after clicking "Change Color". You only need to add the colors for which you've spawned counters and labels for.
+
+## 11. Finishing Up and Publishing.
+![](https://i.imgur.com/Zc0XHQW.jpg)
+If you aren't using the Atom text editor, you'll need to open the Scripting menu in TTS from Modding -> Scripting.
+1. Save your mod one last time and then reload it, just to be safe.
+2. Copy and paste the entire script from your text editor into the box marked "Global". Replace everything that was already there, if anything.
+3. Press "Save & Play". **Make absolutely sure your mod is saved first.** The button saves the script, but does not save the mod itself.
+4. Save your mod again.
+
+If all went well, everything should work fine. Test out a few rounds solo if you're concerned. 
+* The script yell at you if anything goes wrong. If it says "ERROR: blah blah blah", that's me yelling at you for doing it wrong. If it's anything else, that means you probably missed a comma somewhere. If it's not that, then let me know and send me your save file.
+
+If you need to make changes to the mod, you can save it like normal without having to go through the Scripting menu. If you need to make changes to the script, repeat steps 1-4 above.
+
+Once you are satisfied, you can turn saving on. Go back into the top of the script and set `USE_SAVES = true`, then repeat steps 1-4 above. If you don't set this, any money that the bank, companies, and players have will be reset to default whenever a player presses the undo button or loads a save. For that reason, you should also keep this option turned off during testing or it will start saving things you don't want. If you need to reset a save to its default state, turn the option to false, repeat steps 1-4, turn it back to true, and repeat steps 1-4.
+
+
+***
+If you are using the Atom text editor with the official TTS plugin, you can use ctrl+shift+s. This is identical to doing steps 2 and 3 manually, so still save your mod before and after. You should get a "received files" pop-up in Atom and your mod should reload if the script transferred successfully. If not, reload the mod and try again. **Select the entire script and copy it** if this happens to you, as reloading the mod may also reload the old, unedited script into Atom.
+***
+Your mod is now ready to play or publish to the Steam Workshop. Before you go, please check out THIS LINK for handling the mod during play.
