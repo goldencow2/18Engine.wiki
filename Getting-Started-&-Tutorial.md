@@ -58,8 +58,6 @@ The script expects a very particular description to be given to a company's shar
 * 'name' can be anything. Typically you'd use the company's acronym. 
   * **Make sure to write down the name you chose.** You'll have to supply it to the script later. Careful, it's case-sensitive.
   * **Avoid duplicate names.** If two companies use the same name, they will pay money for each others' shares.
-  * **Avoid names that are a subset of other names**. For example, if you abbreviate a New York company as NY and a New York Central company as NYC then the script can't tell the difference between the two. _(This issue will be fixed in a future release but not at the time of this writing)_
-  * **Be careful of descriptions on other objects.** The script will assume any object with the right description is a share. If the mod has, for example, added descriptions to the charters or tokens then you'll need to remove them or tread very carefully.
 * The # can be either the # of shares the certificate represents _(e.g, 1 or 2)_ or the percentage of shares the certificate represents _(e.g, 10, 20, 5, 40)_. In this example I've gone with percentage. 
   * You can choose differently for each company _(though this will mean more work on your part later)_, but all shares of a single company must follow the same format.
   * There can be any number of spaces before or after the number, e.g, "name   # " works just fine even if the number of spaces is different between certificates.
