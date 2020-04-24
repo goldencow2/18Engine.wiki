@@ -54,7 +54,7 @@ Same thing, a money label that can be any object. I've made it nice and big.
 
 **This step is important, and easy to screw up.**
 
-The script expects a very particular description to be given to a company's share certificates. For each certificate, right click it and set it's **description** _(not its name!)_ field according to the format `name#`, as shown in the image above.
+The script expects a very particular description to be given to a company's share certificates. For each certificate, right click it and set it's **description field** _(not its name!)_ according to the format `name#`, as shown in the image above.
 * 'name' can be anything. Typically you'd use the company's acronym. 
   * **Make sure to write down the name you chose.** You'll have to supply it to the script later. Careful, it's case-sensitive.
   * **Avoid duplicate names.** If two companies use the same name, they will pay money for each others' shares.
