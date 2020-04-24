@@ -1,4 +1,5 @@
 ## What will I need and what will I need to know?
+* Download the latest release (Source code.zip) from the [Releases page](https://github.com/goldencow2/18Engine/releases) or just copy the script itself from [HERE](https://github.com/goldencow2/18Engine/blob/master/Global.-1.ttslua).
 * While you don't need to be a TTS mod maker to use this, familiarity with non-scripting features of TTS helps. Some features that the typical mod maker won't touch _(scripting zones and GUIDs)_ will be explained below.
 * You don't need to know how to code, but you will be asked to open up the script in a text editor and modify or paste in a few values.
 * Do not attempt to use the in-game editor for writing code. It's awful. Other than that, any text editor _(Notepad++, Visual Studio, or even plain old Windows-default Notepad)_ will do. If you plan on doing many of these, I'd invest the 15 minutes in installing [Atom and the official TTS Atom plugin](https://api.tabletopsimulator.com/atom/) which can automatically take scripts out of your mod and stick them back in without resorting to copy-paste.
