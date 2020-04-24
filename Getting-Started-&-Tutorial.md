@@ -163,13 +163,13 @@ gameOptions = {
 }
 ```
 Here is a brief overview of the options we used. Again, a full list of options, their description, and default values can be found HERE. Advanced examples of combining options to do things unique to certain 18xx games can be found HERE.
-* `BANK_SIZE` is how much money is included in the bank. If your game has an unlimited bank, then this line should be omitted..
+* `BANK_SIZE` is how much money is included in the bank. If your game has an unlimited bank, then this line should be omitted.
 * `TRANSACTION_LOG_GUID` is the GUID of the notecard we spawned to be our transaction log. If you decide not to use one, this line should be omitted.
 * `MONEY_SYMBOL` is a cosmetic option for all of your money displays. If you don't want one, omit the line or set it to a blank quote `''`.
-* `MONEY_SYMBOL_POSITION` puts the money symbol at the end of the number of `'end'` is the value, or at the front if anything else is given.
+* `MONEY_SYMBOL_POSITION` puts the money symbol at the end of the number of `'end'` is the value, or at the front if anything else is given or the line is omitted. 
 * `BANK_POOL_SHARES_PAY_COMPANY` means a company should pay dividends to itself for shares it has in the bank pool. Corresponding options include `IPO_SHARES_PAY_COMPANY` and `CHARTER_SHARES_PAY_COMPANY`. All of these are false by default so we've omitted the ones that don't apply.
 * `BANK_POOL_ZONE_GUID` is the GUID of the scripting zone we created earlier. If the previous option is true, then this option must be set as well. Correspondingly, use `IPO_ZONE_GUID` for the initial offering. There is no option for charter shares, as the script will always require you to supply the charter GUIDs in the next step. 
-* `SHARE_DESCRIPTIONS_ARE_PERCENTAGE` means the script will expect the number in each certificate's description to be its percentage of the company. If this line is omitted or set to false, the number will represent the total number of shares printed on the certificate.
+* `SHARE_DESCRIPTIONS_ARE_PERCENTAGE` means the script will expect the number in each certificate's description to be its percentage of the company. If this line is omitted or set to false, the number will represent the total number of shares printed on the certificate and it will assume each company has 10 shares.
 * `USE_PRIVATES` should be set to true if your game has private companies. If your game has no private companies, this line can be omitted.
 
 ## 8. Game Entities: Other Actors
@@ -189,7 +189,7 @@ gameEntities = {
     }, --code continues below
 ```
 As of this writing, there are only two options you can set here and depending on the game you might not need to set them. 
-* In `moneyLabelGUID` you should paste the GUID of the object you chose as your bank's money display. If you don't have one, this line can be left as `''`.
+* In `moneyLabelGUID` you should paste the GUID of the object you chose as your bank's money display. If you don't have one, this line can be left as `''`. If your BANK_SIZE option is set to anything, even 0, then this value is required.
 * In `payPrivatesButtonGUID` you should paste the GUID of the object you chose as your button to pay out the private companies _(in this case, that checker I spawned)_. Like above, this is only necessary if USE_PRIVATES is true.
 
 ## 9. Game Entities: Companies
@@ -244,8 +244,8 @@ Companies can be given additional options or override the global gameOptions on 
                 inputCounterGUID = '192292',
                 moneyLabelGUID = '272241',
                 charterGUID = '07cac3',
-                BANK_POOL_SHARES_PAY_COMPANY = false
-                shareDescription = 'San'
+                BANK_POOL_SHARES_PAY_COMPANY = false,
+                shareDescription = 'San',
             },
 ```
 would mean the Sanuki company wouldn't pay itself dividends for bank pool shares and the script will look for the word 'San' in its shares instead of defaulting to the name, 'Sanuki'.
