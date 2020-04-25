@@ -12,6 +12,8 @@
 
 Or find a mod you like on the workshop. Here I'll be using [Tomma's 1889 mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1515312978&searchtext=1889). There are no special considerations you need to take when creating your mod -- other than what I'm about to walk you through below. If your mod already has scripting, this process should still work _(all scripts are different though. See HERE for tips on making sure any old scripting is removed)_.
 
+**Important:** If you are working from a Steam Workshop mod, you'll need to make a saved game and load that saved game -- TTS does not allow you to edit Workshop mods directly.
+
 ## 2. Spawn some objects.
 Before we even look at the code, the script will require you to provide some objects that it will use to display money totals and accept player input. Optionally, you can use a display for the bank's money and a log for transactions. Let's look at the setup for players, companies, the bank, and a transaction log.
 
