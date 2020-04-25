@@ -241,6 +241,8 @@ Each company has four **mandatory** values that you must supply:
 
 Make sure to delete the example companies, or the script will yell at you for not providing their mandatory values.
 
+**Workflow Tip:** If monitor space allows, having TTS open on one half of the screen and the editor on the other will greatly speed up this process.
+
 Companies can be given additional options or override the global gameOptions on an individual basis. For example 
 ```
             ['Sanuki'] = {
