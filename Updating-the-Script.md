@@ -1,0 +1,3 @@
+I pretty bad at the changelog stuff but you can browse through the [releases](https://github.com/goldencow2/18Engine/releases) page to see the latest updates. If any of that sounds nice, all you need to do is copy everything below the gameEntities table into your mod, replacing what was there.
+
+That is, the line `gameOptionDefaults = { ...` and everything below it should replace the same line and everything below it in your mod. You won't need to reenter any values. Then do the whole "save and play" thing you had to do in the first place and update your workshop mod if it's on there.
