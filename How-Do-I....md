@@ -38,7 +38,7 @@ For most 18xx games, you'll also want to turn off the company's ability to full 
                 COMPANIES_CAN_HALF_PAY = true,
             }, 
 ```
-The `COMPANY_CHARTERS_ARE_SHARES` option also sets `HALF_PAY_ROUND` to 1 _("don't round half-pays to the nearest 10")_.
+The `COMPANY_CHARTERS_ARE_SHARES` option also sets `HALF_PAY_ROUND` to 1 _("don't round half-pays to the nearest 10")_.  
 **WARNING:** There is currently no option for a company initially represented by its charter to later start paying out to shares like a normal company. Either a) make a share certificate to place in the player's hands and use the option for changing issue-size described above or b) make an entirely new company with a new charter and transfer all of the minor's assets to it.
 
 ### Shares and Privates with negative values
