@@ -2,6 +2,11 @@ _(This page is a rough work-in-progress just to get something written down)_
 
 Here are some ways to combine options or use options not mentioned in the tutorial to do particular tasks. If there's something not mentioned here, feel free to post it on the issues tab up top.
 
+- [Changing how much revenue a private company pays mid-game.](#changing-how-much-revenue-a-private-company-pays-mid-game)
+- [Changing how much percentage a certificate represents mid-game.](#changing-how-much-percentage-a-certificate-represents-mid-game)
+- [Minor Companies](#minor-companies)
+- [Shares and Privates with negative values](#shares-and-privates-with-negative-values)
+
 ### Changing how much revenue a private company pays mid-game.
 For private companies that close, simply removing them from the player's hand or the company charter will cause them to stop paying. You may even delete them or stash them in a bag, though in general this is bad practice in any mod with scripts.
 
