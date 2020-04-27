@@ -277,6 +277,8 @@ The `inputCounterGUID` and `moneyLabelGUID` are **mandatory** values just as abo
 
 The name between the brackets `[' ']` must be the default name given to the seat by Tabletop Simulator. The full list of colors is [HERE](https://api.tabletopsimulator.com/player-color/) or can be found by hovering over the color after clicking "Change Color". You only need to add the colors for which you've spawned counters and labels for.
 
+**WARNING:** The script expects a hand zone of the correct color for each entry in the PLAYERS table. If you delete or change the color of a hand zone, make sure you update the script as well.
+
 ## 11. Finishing Up and Publishing.
 ![](https://i.imgur.com/Zc0XHQW.jpg)
 If you aren't using the Atom text editor, you'll need to open the Scripting menu in TTS from Modding -> Scripting.
