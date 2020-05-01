@@ -42,7 +42,7 @@ _(Note: Not all game options can be used this way, such as BANK_SIZE, but any op
 
 ## COMPANIES_CAN_HALF_PAY
 **Default value:** false  
-**Description:** This company will have a button that pays half of the amount entered into its counter to shareholders and add the remaining amount to the company's treasury. For odd amounts, the amount paid to the shareholders is rounded up to the nearest 10 and the amount withheld rounded down to the nearest 10 _(e.g, a dividend of $110 would pay $60 to the players and $50 to the company)_. This can be changed by setting [HALF_PAY_ROUND](asdf).
+**Description:** This company will have a button that pays half of the amount entered into its counter to shareholders and add the remaining amount to the company's treasury. For odd amounts, the amount paid to the shareholders is rounded up to the nearest 10 and the amount withheld rounded down to the nearest 10 _(e.g, a dividend of $110 would pay $60 to the players and $50 to the company)_. This can be changed by setting [HALF_PAY_ROUND](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#half_pay_round).
 ```    
     COMPANIES_CAN_HALF_PAY = true,
     COMPANIES_CAN_HALF_PAY = false,
