@@ -49,5 +49,10 @@ _(Note: Not all game options can be used this way, such as BANK_SIZE, but any op
 ```
 
 ## HALF_PAY_ROUND
-**Default value:** 10
-**Description:** Additional option if [COMPANIES_CAN_HALF_PAY](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#companies_can_half_pay) is set. After dividing the amount entered into the counter by two, the half paid to the  shareholders is rounded up to the nearest multiple of this value and the amount withheld is rounded down to the nearest multiple of this value. Entering `1` is equivalent to not rounding.
+**Default value:** 10  
+**Description:** Additional option if [COMPANIES_CAN_HALF_PAY](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#companies_can_half_pay) is set. After dividing the amount entered into the counter by two, the half paid to the  shareholders is rounded up to the nearest multiple of this value and the amount withheld is rounded down to the nearest multiple of this value. Entering `1` is equivalent to not rounding.  
+```
+     COMPANIES_CAN_HALF_PAY = true,
+     HALF_PAY_ROUND = 20
+     --- This company has 20 shares, so we want the dividend to round to the nearest 20.
+```
