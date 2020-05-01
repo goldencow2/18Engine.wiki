@@ -4,6 +4,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 
 * [18Chesapeake, by ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2073469403)
 * [18EB, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2034302499)
+* [18Lilliput, by myself](https://steamcommunity.com/sharedfiles/filedetails/?id=2055830666)
 * [18MEX, by Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
 * [18NEB, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1879122116)
 * [18NL, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1960220642)
@@ -13,6 +14,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [21Moon, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
 * [1824, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2073240190)
 * [1860, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1937989948)
+* [1867, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1871425434)
 * [1870, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1893986324)
 * [1889, by Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [2038, by Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
