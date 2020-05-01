@@ -1,0 +1,1 @@
+If you've got a bug to report or need help implementing the script, you can reach me at the "Issues" tab up top or by sending a message to GC2 on the [TTS 18xx Discord](https://discord.gg/pkAspde). For bugs, it helps to send over your save file _(\Documents\My Games\Tabletop Simulator\Saves)_ or link me to your mod so I can work with it.
