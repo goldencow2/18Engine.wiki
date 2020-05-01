@@ -14,7 +14,7 @@ Or find a mod you like on the workshop. Here I'll be using [Tomma's 1889 mod](ht
 
 **Important:** If you are working from a Steam Workshop mod, you'll need to make a saved game and load that saved game -- TTS does not allow you to edit Workshop mods directly.
 
-\* As of this writing, you must turn off the "Stackable" on your share certificates and private companies unless they are cards _(which, for 99% of mods, they are)_.
+\* As of this writing, shares must either be an object that can't stack or, if they can stack, cards _(which, for 99% of mods, they are)_. If your shares are, say, custom tiles or tokens make sure to turn off the Stackable option for them.
 
 ## 2. Spawn some objects.
 Before we even look at the code, the script will require you to provide some objects that it will use to display money totals and accept player input. Optionally, you can use a display for the bank's money and a log for transactions. Let's look at the setup for players, companies, the bank, and a transaction log.
@@ -30,6 +30,8 @@ Each player will need an input counter and a money label.
   * But remember this object can by anything, so feel free to change the placard's size, shape, color, etc. or even make it different for each player and company.
 
 Spawn one of each for each player seat you want your mod to have. 
+
+Note: During the game, players will need to keep any shares they own in their hands. Make sure the hand zones are properly positioned with the gizmo tool.
 
 ### Companies
 ![](https://i.imgur.com/gEZBtCY.jpg)
