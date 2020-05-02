@@ -103,7 +103,72 @@ gameEntities = {
     MONEY_SYMBOL_POSITION = 'end',
 ```
 
-## BANK_POOL_SHARES_PAY_COMPANY
+## BANK_POOL_SHARES_PAY_COMPANY & BANK_POOL_ZONE_GUID
 **Default value:** false  
 **Value type:**  true/false  
-**Description:** If set to true, any shares in the bank pool will pay a dividend to the corresponding company. In order for the script to know where the bank pool is, you must set [BANK_POOL_ZONE_GUID](asdf) to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone).
+**Description:** If set to true, a company will pay itself dividends for any shares in the bank pool _(open market)_. If this option is set in gameOptions or for at least one company, you must set BANK_POOL_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will let you know if you fail to provide a GUID or if the GUID is invalid.
+```
+    BANK_POOL_SHARES_PAY_COMPANY = true,
+    BANK_POOL_ZONE_GUID = 'theGUID',
+```
+
+## IPO_SHARES_PAY_COMPANY & IPO_ZONE_GUID
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** If set to true, a company will pay itself dividends for any shares in the IPO _(initial offering)_. If this option is set in gameOptions or for at least one company, you must set IPO_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will let you know if you fail to provide a GUID or if the GUID is invalid.
+```
+    IPO_SHARES_PAY_COMPANY = true,
+    IPO_ZONE_GUID = 'theGUID',
+```
+
+## CHARTER_SHARES_PAY_COMPANY
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** If set to true, a company will pay itself dividends for any of its shares on its own charter. 
+```
+    CHARTER_SHARES_PAY_COMPANY = true,
+```
+
+## COMPANIES_CAN_CROSS_INVEST
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** If set to true, a company will be paid dividends for shares of _other companies_ that it holds on its charter. Note: If setting this for individual companies, that means the set company will _receive_ dividends. It won't _pay_ dividends to other companies unless COMPANIES_CAN_CROSS_INVEST is true for them as well.
+```
+     COMPANIES_CAN_CROSS_INVEST = true
+```
+
+## SHARE_DESCRIPTIONS_ARE_PERCENTAGE
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** If set to true, the script will expect the description of the shares to be the percentage of dividends that share should receive, e.g 5%, 20%, 50%. As a reminder, share descriptions must be of the form `name#` or `name #`
+```
+    SHARE_DESCRIPTIONS_ARE_PERCENTAGE = false,
+    --- A share with the description 'name2' counts as two shares.
+    SHARE_DESCRIPTIONS_ARE_PERCENTAGE = true,
+    --- A share with the description 'name2' counts as 2%.
+```
+
+## USE_PRIVATES
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** Creates a button that, when pressed, will cause any object with the description `Private#` or `Private #` to pay money to the player or company holding it. If this is set, you must provide the GUID of an object to serve as the button in `gameEntities -> Other Actors -> ['PRIVATES'] -> payPrivatesButtonGUID`. The script will let you know if you fail to provide it or if the GUID is invalid.
+
+```
+gameOptions = {
+     USE_PRIVATES = true
+}
+
+gameEntities = {
+    OTHER_ACTORS = {
+            ...
+            ['PRIVATES'] = {
+                payPrivatesButtonGUID = 'theGUID'
+            },
+```
+
+## COMPANIES_CAN_OWN_PRIVATES
+**Default value:** true  
+**Value type:**  true/false  
+**Description:** If set to false, the script will not bother to check company charters for privates. Currently a fairly useless setting, eventually it may mean you won't have to provide charter GUIDs when creating your mod.
+
+
