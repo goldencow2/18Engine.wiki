@@ -1,3 +1,6 @@
+## What does 18Engine do for me?
+18Engine allows players to easily transfer money or payout dividends in 18xx games. It will not count routes, lay tiles, or automate any other tasks. If that sounds appealing for your mod, 18Engine is _(relatively)_ easy to implement.
+
 ## What will I need and what will I need to know?
 * Download the latest release (Source code.zip) from the [Releases page](https://github.com/goldencow2/18Engine/releases) or just copy the script itself from [HERE](https://github.com/goldencow2/18Engine/blob/master/Global.-1.ttslua).
 * While you don't need to be a TTS mod maker to use this, familiarity with non-scripting features of TTS helps. Some features that the typical mod maker won't touch _(scripting zones and GUIDs)_ will be explained below.
