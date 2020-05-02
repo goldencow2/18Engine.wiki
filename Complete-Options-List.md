@@ -54,5 +54,29 @@ _(Note: Not all game options can be used this way, such as BANK_SIZE, but any op
 ```
      COMPANIES_CAN_HALF_PAY = true,
      HALF_PAY_ROUND = 20
-     --- This company has 20 shares, so we want the dividend to round to the nearest 20.
+     --- This company has 20 shares, so we want the halves to round up and down to the nearest 20.
+```
+
+## BANK_SIZE
+**Default value:** none  
+**Description:** The amount of money the bank should have at the start of the game. If this is set to anything, even 0, you must provide the GUID of an object to serve as a bank display in `gameEntities -> Other Actors -> ['BANK'] -> moneyLabelGUID`. The script will let you know if you fail to provide it or if the GUID is invalid.
+
+```
+gameOptions = {
+     BANK_SIZE = 10000
+}
+
+gameEntities = {
+    OTHER_ACTORS = {
+            ['BANK'] = {
+                moneyLabelGUID = 'theGUID',
+            },
+```
+
+## TRANSACTION_LOG_GUID
+**Default value:** none  
+**Description:** The GUID of a Tabletop Simulator Notecard object. If set, the script will automatically log transactions by printing them to the notecard _(all transactions are also logged in the chat, regardless of settings)_. The script will let you know if the GUID is invalid.
+
+```
+    TRANSACTION_LOG_GUID = 'theGUID',
 ```
