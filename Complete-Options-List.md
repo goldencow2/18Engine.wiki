@@ -89,7 +89,7 @@ gameEntities = {
 ## MONEY_SYMBOL
 **Default value:** none  
 **Value type:**  "string"  
-**Description:** A symbol or word that will be added to the front or end of all money displays and logs. Defaults to the front of the number, set [MONEY_SYMBOL_POSITION](asdf) to move it to the back.
+**Description:** A symbol or word that will be added to the front or end of all money displays and logs. Defaults to the front of the number, set [MONEY_SYMBOL_POSITION](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#money_symbol_position) to move it to the back.
 ```
     MONEY_SYMBOL = '$',
     MONEY_SYMBOL = 'Splägels',
@@ -98,7 +98,7 @@ gameEntities = {
 ## MONEY_SYMBOL_POSITION
 **Default value:** 'front'  
 **Value type:**  "string"  
-**Description:** Set this to 'end' to move the money symbol set in [MONEY_SYMBOL](asdf) to the back. This really _should_ be a true/false field but you're stuck with this.
+**Description:** Set this to 'end' to move the money symbol set in [MONEY_SYMBOL](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#money_symbol) to the back. This really _should_ be a true/false field but you're stuck with this.
 ```
     MONEY_SYMBOL_POSITION = 'end',
 ```
