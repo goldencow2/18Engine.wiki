@@ -52,18 +52,25 @@ _(Note: Not all game options can be used this way, such as BANK_SIZE, but any op
 
 ## HALF_PAY_ROUND
 **Default value:** 10  
-**Value type:**  number  
+**Value type:**  number or {table}  
 **Description:** Additional option if [COMPANIES_CAN_HALF_PAY](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#companies_can_half_pay) is set. After dividing the amount entered into the counter by two, the half paid to the  shareholders is rounded up to the nearest multiple of this value and the amount withheld is rounded down to the nearest multiple of this value. Entering `1` is equivalent to not rounding.  
 ```
      COMPANIES_CAN_HALF_PAY = true,
      HALF_PAY_ROUND = 20
      --- This company has 20 shares, so we want the halves to round up and down to the nearest 20.
 ```
+You can enter a table of values for HALF_PAY_ROUND, such as `{1,5,10}`. This is meant to be combined with a table of values for ISSUE_SIZE, allowing a different rounding scheme depending on how many shares the company has. The script will inform you if you failed to put in a table for ISSUE_SIZE or if the length of the tables don't match.
+```
+     COMPANIES_CAN_HALF_PAY = true,
+     ISSUE_SIZE = {2,5,10,20}
+     HALF_PAY_ROUND = {1,5,10,10}
+     --The amount to round to depends on if the company has 2, 5, 10, or 20 shares
+```
 
 ## BANK_SIZE
 **Default value:** none  
 **Value type:**  number   
-**Description:** The amount of money the bank should have at the start of the game. If this is set to anything, even 0, you must provide the GUID of an object to serve as a bank display in `gameEntities -> Other Actors -> ['BANK'] -> moneyLabelGUID`. The script will let you know if you fail to provide it or if the GUID is invalid.
+**Description:** The amount of money the bank should have at the start of the game. If this is set to anything, even 0, you must provide the GUID of an object to serve as a bank display in `gameEntities -> Other Actors -> ['BANK'] -> moneyLabelGUID`. The script will inform you if you fail to provide it or if the GUID is invalid.
 
 ```
 gameOptions = {
@@ -80,7 +87,7 @@ gameEntities = {
 ## TRANSACTION_LOG_GUID
 **Default value:** none  
 **Value type:**  "string"  
-**Description:** The GUID of a Tabletop Simulator Notecard object. If set, the script will automatically log transactions by printing them to the notecard _(all transactions are also logged in the chat, regardless of settings)_. The script will let you know if the GUID is invalid.
+**Description:** The GUID of a Tabletop Simulator Notecard object. If set, the script will automatically log transactions by printing them to the notecard _(all transactions are also logged in the chat, regardless of settings)_. The script will inform you if the GUID is invalid.
 
 ```
     TRANSACTION_LOG_GUID = 'theGUID',
@@ -106,7 +113,7 @@ gameEntities = {
 ## BANK_POOL_SHARES_PAY_COMPANY & BANK_POOL_ZONE_GUID
 **Default value:** false  
 **Value type:**  true/false  
-**Description:** If set to true, a company will pay itself dividends for any shares in the bank pool _(open market)_. If this option is set in gameOptions or for at least one company, you must set BANK_POOL_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will let you know if you fail to provide a GUID or if the GUID is invalid.
+**Description:** If set to true, a company will pay itself dividends for any shares in the bank pool _(open market)_. If this option is set in gameOptions or for at least one company, you must set BANK_POOL_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will inform you if you fail to provide a GUID or if the GUID is invalid.
 ```
     BANK_POOL_SHARES_PAY_COMPANY = true,
     BANK_POOL_ZONE_GUID = 'theGUID',
@@ -115,7 +122,7 @@ gameEntities = {
 ## IPO_SHARES_PAY_COMPANY & IPO_ZONE_GUID
 **Default value:** false  
 **Value type:**  true/false  
-**Description:** If set to true, a company will pay itself dividends for any shares in the IPO _(initial offering)_. If this option is set in gameOptions or for at least one company, you must set IPO_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will let you know if you fail to provide a GUID or if the GUID is invalid.
+**Description:** If set to true, a company will pay itself dividends for any shares in the IPO _(initial offering)_. If this option is set in gameOptions or for at least one company, you must set IPO_ZONE_GUID in gameOptions to the GUID of a [Scripting Zone](https://kb.tabletopsimulator.com/game-tools/zone-tools/#scripting-zone). The script will inform you if you fail to provide a GUID or if the GUID is invalid.
 ```
     IPO_SHARES_PAY_COMPANY = true,
     IPO_ZONE_GUID = 'theGUID',
@@ -151,7 +158,7 @@ gameEntities = {
 ## USE_PRIVATES
 **Default value:** false  
 **Value type:**  true/false  
-**Description:** Creates a button that, when pressed, will cause any object with the description `Private#` or `Private #` to pay money to the player or company holding it. If this is set, you must provide the GUID of an object to serve as the button in `gameEntities -> Other Actors -> ['PRIVATES'] -> payPrivatesButtonGUID`. The script will let you know if you fail to provide it or if the GUID is invalid.
+**Description:** Creates a button that, when pressed, will cause any object with the description `Private#` or `Private #` to pay money to the player or company holding it. If this is set, you must provide the GUID of an object to serve as the button in `gameEntities -> Other Actors -> ['PRIVATES'] -> payPrivatesButtonGUID`. The script inform you if you fail to provide it or if the GUID is invalid.
 
 ```
 gameOptions = {
@@ -170,5 +177,21 @@ gameEntities = {
 **Default value:** true  
 **Value type:**  true/false  
 **Description:** If set to false, the script will not bother to check company charters for privates. Currently a fairly useless setting, eventually it may mean you won't have to provide charter GUIDs when creating your mod.
+
+## ISSUE_SIZE
+**Default value:** 10  
+**Value type:**  number or {table}  
+**Description:** The total number of shares a company has. This option does nothing if SHARE_DESCRIPTIONS_ARE_PERCENTAGE is set to true. In other words, the # in your share descriptions must represent the number of shares that certificate represents.
+```
+    ISSUE_SIZE = 20
+    --Each share represents 1/20th of the company.
+```
+You can enter a table of values for ISSUE_SIZE, such as `{2,5,10}`. This will automatically create a button that, when clicked, changes the issue size of the company. The button's text will also display the current issue size. The company's default issue size will be the first value listed.
+```
+    ISSUE_SIZE = {5,10,20}
+    --Each share represents 1/5th, 1/10th, or 1/20th of the company.
+```
+See HALF_PAY_ROUND if your companies can both change size and half pay.
+
 
 
