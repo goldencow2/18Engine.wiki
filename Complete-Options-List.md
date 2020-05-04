@@ -191,7 +191,7 @@ You can enter a table of values for ISSUE_SIZE, such as `{2,5,10}`. This will au
     ISSUE_SIZE = {5,10,20}
     --Each share represents 1/5th, 1/10th, or 1/20th of the company.
 ```
-See HALF_PAY_ROUND if your companies can both change size and half pay.
+See [HALF_PAY_ROUND](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#half_pay_round) if your companies can both change size and half pay.
 
 
 
