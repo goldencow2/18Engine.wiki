@@ -59,7 +59,7 @@ _(Note: Not all game options can be used this way, such as BANK_SIZE, but any op
      HALF_PAY_ROUND = 20
      --- This company has 20 shares, so we want the halves to round up and down to the nearest 20.
 ```
-You can enter a table of values for HALF_PAY_ROUND, such as `{1,5,10}`. This is meant to be combined with a table of values for ISSUE_SIZE, allowing a different rounding scheme depending on how many shares the company has. The script will inform you if you failed to put in a table for ISSUE_SIZE or if the length of the tables don't match.
+You can enter a table of values for HALF_PAY_ROUND, such as `{1,5,10}`. This is meant to be combined with a table of values for [ISSUE_SIZE](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#issue_size), allowing a different rounding scheme depending on how many shares the company has. The script will inform you if you failed to put in a table for ISSUE_SIZE or if the length of the tables don't match.
 ```
      COMPANIES_CAN_HALF_PAY = true,
      ISSUE_SIZE = {2,5,10,20}
