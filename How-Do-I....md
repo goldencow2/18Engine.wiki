@@ -1,6 +1,4 @@
-_(This page is a rough work-in-progress just to get something written down)_
-
-Here are some ways to combine options or use options not mentioned in the tutorial to do particular tasks. If there's something not mentioned here, feel free to post it on the issues tab up top.
+Here are some ways to combine options to do more complicated tasks. If something isn't listed here, check the [Complete Options List](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List). If you're still having trouble, please contact me so I can improve this wiki and/or the script.
 
 - [Changing how much revenue a private company pays mid-game.](#changing-how-much-revenue-a-private-company-pays-mid-game)
 - [Changing how much percentage a certificate represents mid-game.](#changing-how-much-percentage-a-certificate-represents-mid-game)
