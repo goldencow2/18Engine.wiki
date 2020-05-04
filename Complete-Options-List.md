@@ -193,5 +193,12 @@ You can enter a table of values for ISSUE_SIZE, such as `{2,5,10}`. This will au
 ```
 See [HALF_PAY_ROUND](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List#half_pay_round) if your companies can both change size and half pay.
 
+## COMPANY_CHARTERS_ARE_SHARES
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** This option turns the company into the typical "minor company" found in certain 18xx games, and thus does several things. See [HERE](https://github.com/goldencow2/18Engine/wiki/How-Do-I...#minor-companies) for a thorough explanation.
+
+
+
 
 
