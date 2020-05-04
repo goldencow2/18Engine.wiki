@@ -40,3 +40,10 @@ The `COMPANY_CHARTERS_ARE_SHARES` option also sets `HALF_PAY_ROUND` to 1 _("don'
 
 ### Shares and Privates with negative values
 You can use negative numbers in your share/private descriptions and the script will correctly handle it by taking away money when the company pays dividends. This is useful for 1817-style short-selling or some form of loans/bonds.
+
+### Option shares / half shares
+SHARE_DESCRIPTIONS_ARE_PERCENTAGE is suitable for most strange share values, but it is not compatible with multiple values for ISSUE_SIZE. In this case, including a fractional number in the description _(0.5, etc.)_ works just fine.
+```
+ISSUE_SIZE = {2,5,10,20}
+--A share with the description 0.5 would represent 1/4th, 1/10th, 1/20th, or 1/40th of the company respectively.
+```
