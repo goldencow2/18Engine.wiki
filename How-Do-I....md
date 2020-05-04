@@ -4,6 +4,7 @@ Here are some ways to combine options to do more complicated tasks. If something
 - [Changing how much percentage a certificate represents mid-game.](#changing-how-much-percentage-a-certificate-represents-mid-game)
 - [Minor Companies](#minor-companies)
 - [Shares and Privates with negative values](#shares-and-privates-with-negative-values)
+- [Option shares / half shares](#option-shares---half-shares)
 
 ### Changing how much revenue a private company pays mid-game.
 For private companies that close, simply removing them from the player's hand or the company charter will cause them to stop paying. You may even delete them or stash them in a bag, though in general this is bad practice in any mod with scripts.
