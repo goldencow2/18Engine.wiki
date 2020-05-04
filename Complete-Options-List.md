@@ -198,7 +198,9 @@ See [HALF_PAY_ROUND](https://github.com/goldencow2/18Engine/wiki/Complete-Option
 **Value type:**  true/false  
 **Description:** This option turns the company into the typical "minor company" found in certain 18xx games, and thus does several things. See [HERE](https://github.com/goldencow2/18Engine/wiki/How-Do-I...#minor-companies) for a thorough explanation.
 
-
-
+## COMPANY_CREDITS
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** Companies with this set to true will not take from or give money to the bank. Only relevant if BANK_SIZE is set. 
 
 
