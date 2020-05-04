@@ -14,8 +14,7 @@ If your private companies needs multiple different pay-out values, copy and past
   * Don't try this trick with any object where you provided a GUID _(such as a charter)_. Objects combined into one with the States feature will have different GUIDs and the state currently not showing won't be found by the script _(and probably crash it)_.
 
 ### Changing how much percentage a certificate represents mid-game.
-Currently you'll need to use the same multiple-objects workaround described for privates above. You'll also need to set `SHARE_DESCRIPTIONS_ARE_PERCENTAGE = true` or the script will assume your company always has 10 shares.
-* Give me, like, a week and there will be a button for changing issue-size mid-game which will be much better for your players.
+The trick above, with states, will work, but 18Engine has a built-in feature for changing issue size. See ISSUE_SIZE.
 
 ### Minor Companies
 By "minor companies" I mean companies which only have a single certificate and that certificate is the company's charter. 18Engine assumes charters and shares are different objects, so you'll need to set `COMPANY_CHARTERS_ARE_SHARES = true,` for the company(s) in question. This will make the company pay its entire dividend to the player who clicked the "pay out" button. Remember you can set game options for individual companies by including it in the company's table:
