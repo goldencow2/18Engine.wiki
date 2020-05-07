@@ -240,12 +240,13 @@ And here it is with two of the 1889 companies added:
 ```
 Each company follows the same format. Copy and paste the example given for each company in your game _(don't forget the commas!)_. 
 
-Each company has three **mandatory** values that you must supply:
+Each company has two **mandatory** values that you must supply:
 * The name, placed between quotes inside the brackets `['Company Name']`. **This should be the exact name you put in the description of your share certificates.** This is also the name printed to chat and the transaction log when the company does things.
 * The `inputCounterGUID`, which is the GUID of the counter object you spawned for that company.
-* The `moneyLabelGUID`, which is the GUID of the object you chose to display the company's money.
 
-`charterGUID` is the GUID of the company's charter. It is technically optional but it is required if shares or private companies can end up on the charter. If your game doesn't need that, you can delete the line or leave it blank. The script will inform you if you make a mistake.
+Companies have to values that are technically optional, but most games will need them.
+* The `moneyLabelGUID`, which is the GUID of the object you chose to display the company's money. If your company doesn't have a label for some reason, you can leave this blank.
+* The `charterGUID`, which is the GUID of the company's charter. If your company doesn't have a charter or if your game doesn't need to know if there are privates/shares on the charter you can leave this blank. In 1889's case, private companies can be sold in so the script needs to know where to look for them.
 
 Make sure to delete the example companies, or the script will yell at you for not providing their mandatory values.
 
