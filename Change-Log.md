@@ -1,5 +1,8 @@
 (bug fixes from before 2.0 aren't listed)
 
+### 2.5
+* shareZoneGUID option added for players, allowing shares to be counted even if they're not in hand.
+
 ### 2.4
 * New option, COMPANIES_CAN_BANK_TRANSFER. If set to false, the company won't have "take money" or "spend money" buttons. 
 * New option, COMPANIES_PAY_FLAT_RATE. If set to true, each single share _(or every 10% if SHARE_DESCRIPTIONS_ARE_PERCENTAGE is set)_ pays the amount entered into the input counter. That is, it's not divided by 10 or whatever. 
