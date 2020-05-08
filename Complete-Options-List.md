@@ -203,4 +203,33 @@ See [HALF_PAY_ROUND](https://github.com/goldencow2/18Engine/wiki/Complete-Option
 **Value type:**  true/false  
 **Description:** Companies with this set to true will not take from or give money to the bank. Only relevant if BANK_SIZE is set. 
 
+## COMPANIES_CAN_BANK_TRANSFER
+**Default value:** true  
+**Value type:**  true/false  
+**Description:** Companies with this set to false will not have "Spend Money" or "Take Money" buttons. This is useful for things that have shares but don't actually handle money themselves.
+
+## COMPANIES_PAY_FLAT_RATE
+**Default value:** false  
+**Value type:**  true/false  
+**Description:** If true, each share pays its owner the amount entered into the input counter instead of dividing that amount between the shares. If SHARE_DESCRIPTIONS_ARE_PERCENTAGE is set, each 10% owned pays this amount. This is useful for game systems that are too complex to be handled as privates but not actually a company in the traditional sense.
+
+## HAND_SHARES_PAY_PLAYER
+**Default value:** true  
+**Value type:**  true/false  
+**Description:** If set to false, the script will not search the players' hands for shares. Typically you'd also set the shareZoneGUID option for each player.
+
+## shareZoneGUID
+**Default value:** none  
+**Value type:**  "string"  
+**Description:** _(This option is added to the table of each individual player)_ The GUID of a scripting zone or any other object _(such as a notecard, a block, etc.)_. If a scripting zone is entered, shares placed in that zone will pay the corresponding player. If an object is entered, shares placed on top of that object will pay the corresponding player. This is in addition to shares in the player's hand unless HAND_SHARES_PAY_PLAYER is set to false.
+```
+    }, PLAYERS = {
+            ['Red'] = {
+                inputCounterGUID = 'a7beda',
+                moneyLabelGUID = 'b1bbcf',
+                shareZoneGUID = '49bc12'
+            },
+            --etc.
+```
+
 
