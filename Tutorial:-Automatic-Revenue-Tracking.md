@@ -82,18 +82,45 @@ Take a moment to compare this picture of our scripting zones and the values we p
 
 ## Other Options
 If you've followed everything above then you're done. The script will do the following by default:
-* Right-Clicking a company's payout button will move it's revenue marker. A tooltip on the button informs the players of this.
+* Right-Clicking a company's payout button will move it's revenue marker. A tooltip on the button informs the players of this. If a company has no revenue marker the script will not break.
 * Moving a company's revenue marker manually will automatically adjust the company's input counter to 10 times the chosen value. You'll have to inform players of this yourself.
-* 
+* Tokens dropped onto the revenue tracker will snap to position, no snap points or grids or other settings required.
+* Tokens dropped onto the revenue tracker will be set to "not sticky", meaning they can be picked up without lifting anything that happens to be stacked on top of them.
 
-There are three options you can set globally or on a per-company basis:
-* `TRACK_ON_RIGHT_CLICK` will reverse the script's behavior if set to `false`. _Left-clicking_ will move the company's revenue marker, right-clicking will not. A tooltip on the button informs the players of this.
+There are four options you can set globally or on a per-company basis:
+* `TRACK_REVENUE`: If set to false, companies will no longer automatically move their revenue marker and the button tooltip will be hidden. This isn't required, but is aesthetically better if a company has no revenue marker.
 ```
             ['SB'] = {
                 inputCounterGUID = '1072a3',
                 moneyLabelGUID = '931cfb',
                 charterGUID = '8f8f55',
-                TRACK_ON_RIGHT_CLICK = false
+                TRACK_REVENUE = false,
             },
 ```
-* `ADJUST_INPUT_BY_REVENUE`, if set to false, will turn off the automatic 
+* `TRACK_ON_RIGHT_CLICK`: If set to false, this will reverse the script's behavior. _Left-clicking_ will move the company's revenue marker, right-clicking will not. A tooltip on the button informs the players of this.
+```
+            ['SB'] = {
+                inputCounterGUID = '1072a3',
+                moneyLabelGUID = '931cfb',
+                charterGUID = '8f8f55',
+                TRACK_ON_RIGHT_CLICK = false,
+            },
+```
+* `ADJUST_INPUT_BY_REVENUE`: If set to false, numbers will no longer be automatically entered into the company's input counter.
+```
+            ['SB'] = {
+                inputCounterGUID = '1072a3',
+                moneyLabelGUID = '931cfb',
+                charterGUID = '8f8f55',
+                ADJUST_INPUT_BY_REVENUE = false,
+            },
+```
+* `TRACK_REVENUE_PER_SHARE`: If set to true, the numbers on the revenue tracker will not represent "total revenue / 10" but instead will represent "total revenue / issue size". For 10-share companies this is identical, but for anything else it will show the actual amount of dividends received per share. It is recommended to set `ADJUST_INPUT_BY_REVENUE` to false, as it works unintuitively when combined with this option.
+```
+            ['SB'] = {
+                inputCounterGUID = '1072a3',
+                moneyLabelGUID = '931cfb',
+                charterGUID = '8f8f55',
+                TRACK_REVENUE_PER_SHARE = false,
+            },
+```
