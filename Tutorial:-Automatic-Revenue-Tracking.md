@@ -3,7 +3,7 @@ The automatic revenue tracker is a useful tool you can add to your mods to aid t
 Adding this feature requires only a few well-placed scripting zones, some properly labeled revenue markers, and a handful of values entered into the script.
 
 ## 1. Set-up the Scripting Zones
-We'll be using 18CZ as our example; it has a shelf in the revenue tracker to make room for the logo.  
+We'll be using 1824 as our example; it has a shelf in the revenue tracker to make room for the logo.  
 
 ![](https://i.imgur.com/J8RSZoC.jpg)
 
@@ -23,7 +23,7 @@ Adjusting the size of the scripting zone is easier if you use the volume scale t
 
 **Caution:** When you select an object with the gizmo tool, a green box will surround it. This green box might be slightly off from the actual position of the zone and shouldn't be used to help you line up the zone.  
 
-If your revenue tracker is completely rectangular, then you're done. With 18CZ we'll need a second zone to cover the last row so we just repeat the process.  
+If your revenue tracker is completely rectangular, then you're done. With 1824 we'll need a second zone to cover the last row so we just repeat the process.  
 
 ![](https://i.imgur.com/MLVnpPN.jpg)
 ![](https://i.imgur.com/xoSzgtZ.jpg)
