@@ -38,7 +38,7 @@ _(This is the default angle you see when you make a new mod, but it doesn't hurt
 Your revenue tracker should be legible, left-to-right, at this angle.
 
 ## Revenue Markers  
-Each company that you want tracked will need a token with the description `Name Revenue` or `NameRevenue`. The name should match the name given to the company in its table in the script. `Revenue` is just the word "Revenue", or "revenue".
+Each company that you want tracked will need a token with the description `Name Revenue` or `NameRevenue`. The name should match the name given to the company in its table in the script. `Revenue` is just the word "Revenue", capital 'R'.
 
 ![](https://i.imgur.com/spv0yqa.jpg)
 
