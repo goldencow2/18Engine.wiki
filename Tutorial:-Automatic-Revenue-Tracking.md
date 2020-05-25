@@ -38,7 +38,7 @@ _(This is the default angle you see when you make a new mod, but it doesn't hurt
 Your revenue tracker should be legible, left-to-right, at this angle.
 
 ## Revenue Markers  
-Each company that you want tracked will need a token with the description `Name Revenue` or `NameRevenue`. The name should match the name given to the company in its table in the script. `Revenue` is just the word "Revenue", capital 'R'.
+Each company that you want tracked will need a token with the description `Name Revenue` or `NameRevenue`. The name should match the name given to the company in its table in the script. `Revenue` is just the word "Revenue". "REVENUE" or "revenue" will work as well.
 
 ![](https://i.imgur.com/spv0yqa.jpg)
 
@@ -79,6 +79,20 @@ Each row in the `['REVENUE_TRACKER']` table corresponds to one of the scripting 
 
 Take a moment to compare this picture of our scripting zones and the values we put in to see if it makes sense _(full size image [here](https://i.imgur.com/xoSzgtZ.jpg))_.
 ![](https://i.imgur.com/xoSzgtZ.jpg)
+
+There is one more, optional, value that you can supply, `['VERTICAL_INC']`. `['VERTICAL_INC']` is the amount revenue increases if you do down one row. Typically this is just the length of the row so you don't need to supply this value, but you may have an oddly shaped revenue tracker like the one below.
+
+![](https://i.imgur.com/zvYBHfF.png)
+
+The gap in the middle of the tracker means we can't just use one zone, but if we use two zones we need to tell the script to jump from '50' to '110' and from '100' to '160'. We do this by setting `['VERTICAL_INC']=10`, that is, each row should be 10 more than the one above it _(remember it's not 100 because we're working with revenue/10)_.
+
+```
+            ['REVENUE_TRACKER'] = {
+                {['GUID']='0e71b9', ['ROWS']=15, ['COLS']=5, ['START']=1, ['VERTICAL_INC'] = 10,},
+                {['GUID']='ac97f1', ['ROWS']=15, ['COLS']=5, ['START']=6, ['VERTICAL_INC'] = 10,},
+                --etc.
+            },
+```
 
 ## Other Options
 If you've followed everything above then you're done. The script will do the following by default:
