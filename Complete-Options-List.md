@@ -139,7 +139,31 @@ gameEntities = {
 ## COMPANIES_CAN_CROSS_INVEST
 **Default value:** false  
 **Value type:**  true/false  
-**Description:** If set to true, a company will be paid dividends for shares of _other companies_ that it holds on its charter. Note: If setting this for individual companies, that means the set company will _receive_ dividends. It won't _pay_ dividends to other companies unless COMPANIES_CAN_CROSS_INVEST is true for them as well.
+**Description:** If set to true, the shares of this company (or all companies if set in gameOptions) can be owned by other companies. Note: If setting this for individual companies, that means the set company will _pay_ dividends to other companies. It won't _receive_ dividend from other companies unless COMPANIES_CAN_CROSS_INVEST is true for them as well.
+```
+     COMPANIES_CAN_CROSS_INVEST = true
+```
+This option is further modified with `COMPANIES_CAN_OWN_OTHER_SHARES`. This is true by default, but irrelevant if no companies are set with COMPANIES_CAN_CROSS_INVEST. Companies with `COMPANIES_CAN_OWN_OTHER_SHARES` set to false will not be paid dividends for shares in other companies, even if those companies have `COMPANIES_CAN_CROSS_INVEST` set to true.
+
+In practice, if every company can own every company like in 1841 then you can set `COMPANIES_CAN_CROSS_INVEST` to true in gameOptions and call it a day.
+```lua
+     --This company CAN own shares in other companies and other companies CAN own shares in it.
+     COMPANIES_CAN_CROSS_INVEST = true
+     COMPANIES_CAN_OWN_OTHER_SHARES = true
+
+     --This company can own shares in other companies but other companies CANNOT own shares in it.
+     COMPANIES_CAN_CROSS_INVEST = false
+     COMPANIES_CAN_OWN_OTHER_SHARES = true
+
+     --This company CANNOT own shares in other companies but other companies CAN own shares in it.
+     COMPANIES_CAN_CROSS_INVEST = true
+     COMPANIES_CAN_OWN_OTHER_SHARES = false
+```
+
+## COMPANIES_CAN_OWN_OTHER_SHARES
+**Default value:** true  
+**Value type:**  true/false  
+**Description:** If set to true, the shares of this company (or all companies if set in gameOptions) can be owned by other companies. Note: If setting this for individual companies, that means the set company will _pay_ dividends to other companies. It won't _receive_ dividend from other companies unless COMPANIES_CAN_CROSS_INVEST is true for them as well.
 ```
      COMPANIES_CAN_CROSS_INVEST = true
 ```
