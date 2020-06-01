@@ -17,8 +17,6 @@ Or find a mod you like on the workshop. Here I'll be using [Tomma's 1889 mod](ht
 
 **Important:** If you are working from a Steam Workshop mod, you'll need to make a saved game and load that saved game -- TTS does not allow you to edit Workshop mods directly.
 
-\* As of this writing, shares must either be an object that can't stack or, if they can stack, cards _(which, for 99% of mods, they are)_. If your shares are, say, custom tiles or tokens make sure to turn off the Stackable option for them.
-
 ## 2. Spawn some objects.
 Before we even look at the code, the script will require you to provide some objects that it will use to display money totals and accept player input. Optionally, you can use a display for the bank's money and a log for transactions. Let's look at the setup for players, companies, the bank, and a transaction log.
 
