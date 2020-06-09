@@ -17,7 +17,8 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Scan | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1888950061)
 * [18TE | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1951757703)
 * [18VA | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2077904188)
-* [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
+* [1817NA | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2124511621)
+* [1817WO | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2123637818)
 * [1822+ | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2118474210)
 * [1822CA | Zee Germans, Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1866901172)
 * [1822MX | Dxpenguinman](https://steamcommunity.com/sharedfiles/filedetails/?id=2120755787)
@@ -33,6 +34,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1882 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2074414881)
 * [1889 | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
+* [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
 * [Poseidon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2091279427)
 * [Ur: 1830 BC | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2076657771)
 
