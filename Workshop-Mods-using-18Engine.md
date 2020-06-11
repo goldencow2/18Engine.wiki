@@ -36,6 +36,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1889 | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
+* [Harzbahn 1873 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126676446)
 * [Poseidon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2091279427)
 * [Ur: 1830 BC | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2076657771)
 
