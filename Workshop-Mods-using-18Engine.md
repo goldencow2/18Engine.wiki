@@ -34,6 +34,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1870 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1893986324)
 * [1879 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1878327136)
 * [1882 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2074414881)
+* [1886 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2126472315)
 * [1889 | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
