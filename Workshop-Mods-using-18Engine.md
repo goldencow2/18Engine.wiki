@@ -25,6 +25,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1822MX | Dxpenguinman](https://steamcommunity.com/sharedfiles/filedetails/?id=2120755787)
 * [1824 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2073240190)
 * [1830 | Breich](https://steamcommunity.com/sharedfiles/filedetails/?id=1529720431)
+* [1832: The South | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2128017638)
 * [1848 Australia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126627246)
 * [1854 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2085119397)
 * [1856 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2116216336)
