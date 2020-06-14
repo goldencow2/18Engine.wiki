@@ -10,6 +10,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18GA | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1870575809)
 * [18GB | ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2085577432)
 * [18Lilliput | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2055830666)
+* [18 Los Angeles | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129850735)
 * [18MEX | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
 * [18NEB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1879122116)
 * [18NewEngland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2126672508)
