@@ -19,6 +19,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18NY | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2075494524)
 * [18Scan | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1888950061)
 * [18TE | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1951757703)
+* [18TraXX | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2135470501)
 * [18VA | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2077904188)
 * [1817NA | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2124511621)
 * [1817WO | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2123637818)
