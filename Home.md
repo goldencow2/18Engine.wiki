@@ -4,7 +4,7 @@ You can find the latest release by copying the text [HERE](https://github.com/go
 
 ## Getting Started
 * You can click [HERE](https://github.com/goldencow2/18Engine/wiki/Getting-Started-&-Tutorial) for an overview of the system and a worked example of adding scripting to 1889.
-* A full list of features, with examples, can be found HERE.
+* A full list of features, with examples, can be found [HERE](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List).
 * If you have a question about how to implement certain aspect of 18xx games, try [THIS PAGE](https://github.com/goldencow2/18Engine/wiki/How-Do-I...).
 
 
