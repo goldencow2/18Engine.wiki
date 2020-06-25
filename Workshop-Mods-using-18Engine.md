@@ -24,7 +24,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18VA | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2077904188)
 * [1817NA | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2124511621)
 * [1817WO | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2123637818)
-* [1822+ | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2118474210)
+* [1822 (with scenarios) | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2118474210)
 * [1822CA | Zee Germans, Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1866901172)
 * [1822MX | Dxpenguinman](https://steamcommunity.com/sharedfiles/filedetails/?id=2120755787)
 * [1824 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2073240190)
