@@ -6,6 +6,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18AL | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2123293748)
 * [18Chesapeake | ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2073469403)
 * [18CO: Rock & Stock | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2138974677)
+* [18C2C | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2152825288)
 * [18CZ | Rei](https://steamcommunity.com/sharedfiles/filedetails/?id=2101685579)
 * [18EB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2034302499)
 * [18EU | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2088860708)
