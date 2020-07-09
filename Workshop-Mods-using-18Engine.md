@@ -18,6 +18,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Lilliput | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2055830666)
 * [18 Los Angeles | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129850735)
 * [18MEX | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
+* [18MS (messy but playable) | Anonymous](https://drive.google.com/file/d/12KuaO2_qPlbW6ISJA7LdxmXxAgO5jX4x/view?usp=sharing) _(place in Documents / My Games / Tabletop Simulator / Saves)_
 * [18NEB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1879122116)
 * [18NewEngland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2126672508)
 * [18NL | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1960220642)
