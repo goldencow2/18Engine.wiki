@@ -1,3 +1,2 @@
-Come play with total strangers.
-
+Come play with total strangers.  
 https://discord.com/invite/pkAspde
