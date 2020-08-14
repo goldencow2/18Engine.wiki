@@ -51,6 +51,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1860 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1937989948)
 * [1861 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2125587811)
 * [1862EA | Coobie, Breich, Rei, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2058450627)
+* [1865: Sardinia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2197509174)
 * [1867 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1871425434)
 * [1870 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1893986324)
 * [1872 (1862 offshoot in testing) | kfoelsch](https://steamcommunity.com/sharedfiles/filedetails/?id=2160269361)
