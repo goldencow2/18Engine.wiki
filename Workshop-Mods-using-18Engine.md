@@ -71,5 +71,5 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [Steam over Holland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1851948050)
 * [Ur: 1830 BC | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2076657771)
 
-And please check out [Breich's Workshop](https://steamcommunity.com/id/brett_ahh/myworkshopfiles/?appid=286160) as they've done some fine scriptwork of their own.
+And please check out [Rei's Workshop](https://steamcommunity.com/id/Rx9base/myworkshopfiles/?appid=286160) and [Breich's Workshop](https://steamcommunity.com/id/brett_ahh/myworkshopfiles/?appid=286160) as they've done some fine scriptwork of their own.
 
