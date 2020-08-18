@@ -8,6 +8,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18CO: Rock & Stock | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2138974677)
 * [18C2C | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2152825288)
 * [18CZ | Rei](https://steamcommunity.com/sharedfiles/filedetails/?id=2101685579)
+* [18Dracula | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2201018465)
 * [18EB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2034302499)
 * [18EU | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2088860708)
 * [18EU (unofficial variant) | kfoelsch](https://steamcommunity.com/sharedfiles/filedetails/?id=2149612226)
