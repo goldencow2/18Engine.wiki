@@ -77,6 +77,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1899+1 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2132982170)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
+* [East Asia Expansion | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2148963941)
 * [Harzbahn 1873 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126676446)
 * [Poseidon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2091279427)
 * [Steam over Holland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1851948050)
