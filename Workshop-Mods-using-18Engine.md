@@ -74,6 +74,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1888 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2132886667)
 * [1889 | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [1891 | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2137401706)
+* [1895 Namibia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2216888834)
 * [1899+1 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2132982170)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
