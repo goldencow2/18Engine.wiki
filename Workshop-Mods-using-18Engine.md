@@ -58,6 +58,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1836jr (1856 rules) | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2116216336) 
 * [1837 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2228563594)
 * [1841 (inc. Lite) | l33twash0r](https://steamcommunity.com/sharedfiles/filedetails/?id=2129263212)
+* [1842 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2234938709)
 * [1843 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2208245356)
 * [1844 | GC2, Breich](https://steamcommunity.com/sharedfiles/filedetails/?id=2217934648)
 * [1846 | JR.Langer, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129263212)
