@@ -86,12 +86,33 @@ There is one more, optional, value that you can supply, `['VERTICAL_INC']`. `['V
 
 The gap in the middle of the tracker means we can't just use one zone, but if we use two zones we need to tell the script to jump from '50' to '110' and from '100' to '160'. We do this by setting `['VERTICAL_INC']=10`, that is, each row should be 10 more than the one above it _(remember it's not 100 because we're working with revenue/10)_.
 
-```
+```lua
             ['REVENUE_TRACKER'] = {
                 {['GUID']='0e71b9', ['ROWS']=15, ['COLS']=5, ['START']=1, ['VERTICAL_INC'] = 10,},
                 {['GUID']='ac97f1', ['ROWS']=15, ['COLS']=5, ['START']=6, ['VERTICAL_INC'] = 10,},
                 --etc.
             },
+```
+
+## 9/24/2020 Update
+You can now add `['REVERSE_COLS']=true` and `['REVERSE_ROWS']=true` to individual sub-tables in the REVENUE_TRACKER table.
+
+`['REVERSE_COLS']=true` means the numbers count from right-to-left. `['REVERSE_ROWS']=true` means the bottom-most row in the scripting zone should contain the lowest numbers and go upwards from there. **In both cases, `['START']` should still refer to the lowest number in the scripting zone.**
+
+```lua
+            ['REVENUE_TRACKER'] = {
+                {['GUID']='ff23a4', ['ROWS']=4, ['COLS']=32, ['START']=1, ['REVERSE_ROWS']=true},
+            }
+```
+
+A "snaking" tracker:
+```lua
+            ['REVENUE_TRACKER'] = {
+                {['GUID']='ff23a4', ['ROWS']=1, ['COLS']=10, ['START']=1,},
+                {['GUID']='asdfgh', ['ROWS']=1, ['COLS']=10, ['START']=11, ['REVERSE_COLS']=true},
+                {['GUID']='qwerty', ['ROWS']=1, ['COLS']=10, ['START']=21,},
+                {['GUID']='zxcvbn', ['ROWS']=1, ['COLS']=10, ['START']=31, ['REVERSE_COLS']=true},
+            }
 ```
 
 ## Other Options
