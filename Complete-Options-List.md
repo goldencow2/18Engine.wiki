@@ -1,3 +1,5 @@
+(Note: This is woefully out of date. If you scroll down within the script you can find a complete list of options in gameOptionDefaults which should hopefully be explained well enough)
+
 # Game Options
 ## Format
 Options must be pasted into the gameOptions table in a specific format, such as the example below:
