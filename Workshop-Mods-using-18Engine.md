@@ -86,6 +86,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1895 Namibia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2216888834)
 * [1899+1 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2132982170)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
+* [2038, Alternate Art | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2249617106)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
 * [East Asia Expansion | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2148963941)
 * [Harzbahn 1873 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126676446)
