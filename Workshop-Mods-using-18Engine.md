@@ -2,6 +2,7 @@ If you found this script to be helpful, it would be super neat if you mentioned 
 
 If you're considering 18Engine for your own projects, these might also serve as helpful examples.
 
+* [1761 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2252827569)
 * [18Africa | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2023830261)
 * [18AL | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2123293748)
 * [18Ardennes | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2214705110)
