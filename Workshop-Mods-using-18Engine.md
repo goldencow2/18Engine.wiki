@@ -21,6 +21,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Ireland | GC2, ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2192659572)
 * [18IrePL | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2143319762)
 * [18JP-T | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2210635510)
+* [18JR | Dr. Bear Sex](https://steamcommunity.com/sharedfiles/filedetails/?id=2252143516)
 * [18Lilliput | GC2, Mortis316uk, KainCD](https://steamcommunity.com/sharedfiles/filedetails/?id=2226710513)
 * [18 Los Angeles | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129850735)
 * [18MEX | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
