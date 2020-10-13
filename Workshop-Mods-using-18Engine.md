@@ -91,6 +91,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
 * [2038, Alternate Art | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2249617106)
 * [21Moon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2062576465)
+* [City of the Big Shoulders | Rabbit](https://steamcommunity.com/sharedfiles/filedetails/?id=2254295014)
 * [East Asia Expansion | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2148963941)
 * [Harzbahn 1873 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126676446)
 * [Poseidon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2091279427)
