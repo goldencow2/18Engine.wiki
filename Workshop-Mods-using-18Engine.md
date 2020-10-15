@@ -50,6 +50,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18?? (18qq) | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2207353498)
 * [1800 | oyazee, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2200870692)
 * [1812 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2246372557)
+* [1817 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2258057277)
 * [1817NA | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2124511621)
 * [1817WO | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2123637818)
 * [1822 (with scenarios) | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2118474210)
