@@ -47,6 +47,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18SY (Original) | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2159263927)
 * [18TE | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1951757703)
 * [18TraXX | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2135470501)
+* [18USA | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2263533016)
 * [18VA | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2077904188)
 * [18West 2nd. Ed | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2222039806)
 * [18?? (18qq) | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2207353498)
