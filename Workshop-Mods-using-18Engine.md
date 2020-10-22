@@ -39,7 +39,6 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18OE Scenarios | GC2, Shazzner](https://steamcommunity.com/workshop/filedetails/?id=2256923642)
 * [18OL | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2183851491)
 * [18PA | GC2, Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2231042271)
-* [18PT | lemon](https://steamcommunity.com/sharedfiles/filedetails/?id=2052409662)
 * [18Ruhr | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2169402774)
 * [18Scan | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1888950061)
 * [18SS | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2212756236)
