@@ -305,4 +305,4 @@ Once you are satisfied, you can turn saving on. Go back into the top of the scri
 ***
 If you are using the Atom text editor with the official TTS plugin, you can use ctrl+shift+s. This is identical to doing steps 2 and 3 manually, so still save your mod before and after. You should get a "received files" pop-up in Atom and your mod should reload if the script transferred successfully. If not, reload the mod and try again. **Select the entire script and copy it** if this happens to you, as reloading the mod may also reload the old, unedited script into Atom.
 ***
-Your mod is now ready to play or publish to the Steam Workshop. Before you go, please check out THIS LINK for handling the mod during play.
+Your mod is now ready to play or publish to the Steam Workshop.
