@@ -13,7 +13,7 @@
 ## 1. Create your mod.
 ![](https://i.imgur.com/y5PBOsa.jpg)
 
-Or find a mod you like on the workshop. Here I'll be using [Tomma's 1889 mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1515312978&searchtext=1889). There are no special considerations you need to take when creating your mod* -- other than what I'm about to walk you through below. If your mod already has scripting, this process should still work _(all scripts are different though. See HERE for tips on making sure any old scripting is removed)_.
+Or find a mod you like on the workshop. Here I'll be using [Tomma's 1889 mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1515312978&searchtext=1889). There are no special considerations you need to take when creating your mod* -- other than what I'm about to walk you through below. If your mod already has scripting, this process should still work.
 
 **Important:** If you are working from a Steam Workshop mod, you'll need to make a saved game and load that saved game -- TTS does not allow you to edit Workshop mods directly.
 
@@ -77,7 +77,7 @@ The script expects a very particular description to be given to a company's shar
 ## 4. Set-up your Private Companies
 ![](https://i.imgur.com/cAJFMDc.jpg)
 
-If your game has private companies, setting them up is very similar to setting up the shares. Each private company needs the description `Private#` . "Private" must be spelled exactly like this, with the upper-case 'P', and # is the amount of revenue the private company pays _(see HERE if your private companies pay out changing amounts during the game)_.
+If your game has private companies, setting them up is very similar to setting up the shares. Each private company needs the description `Private#` . "Private" must be spelled exactly like this, with the upper-case 'P', and # is the amount of revenue the private company pays _(see [HERE](https://github.com/goldencow2/18Engine/wiki/How-Do-I...) if your private companies pay out changing amounts during the game)_.
 
 You will also need to spawn an object to hold a button -- the button that will tell the script to give everyone money for their private companies when it is pressed. Here, I'll use this checker.
 
@@ -262,7 +262,7 @@ Companies can be given additional options or override the global gameOptions on 
 ```
 would mean the Sanuki company wouldn't pay itself dividends for bank pool shares and the script will look for the word 'San' in its shares instead of defaulting to the name, 'Sanuki'.
 
-See HERE for a full explanation and list of options.
+See [HERE](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List) for a full explanation and list of options.
 
 ## 10. Game Entities: Players
 This is essentially the same as the previous step.
