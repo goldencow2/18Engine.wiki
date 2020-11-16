@@ -122,7 +122,7 @@ Let's examine this from top-to-bottom.
 * The third line begins with `USE_SAVES = false`. We'll go over this at the end, when you're ready to publish, but until then leave it at 'false'.
 
 ## 7. Changing the Game Options
-Every 18xx game has unique quirks, so you'll have to manually enter your game options. There are many options you can set; see a full list HERE _(note: WIP. Scroll down to the default values to see the current options)_. 18Engine will provide a default value for anything you don't explicitly list.
+Every 18xx game has unique quirks, so you'll have to manually enter your game options. There are many options you can set; see a full list [HERE](https://github.com/goldencow2/18Engine/wiki/Complete-Options-List). 18Engine will provide a default value for anything you don't explicitly list.
 
 You'll need to enter your options in the gameOptions table:
 ```
@@ -170,7 +170,7 @@ gameOptions = {
     USE_PRIVATES = true,
 }
 ```
-Here is a brief overview of the options we used. Again, a full list of options, their description, and default values can be found HERE. Advanced examples of combining options to do things unique to certain 18xx games can be found HERE.
+Here is a brief overview of the options we used.
 * `BANK_SIZE` is how much money is included in the bank. If your game has an unlimited bank, then this line should be omitted.
 * `TRANSACTION_LOG_GUID` is the GUID of the notecard we spawned to be our transaction log. If you decide not to use one, this line should be omitted.
 * `MONEY_SYMBOL` is a cosmetic option for all of your money displays. If you don't want one, omit the line or set it to a blank quote `''`.
