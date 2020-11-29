@@ -4,7 +4,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 
 * [1761 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2252827569)
 * [18Africa | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2023830261)
-* [18AL | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2123293748)
+* [18AL | watshisname08](https://steamcommunity.com/sharedfiles/filedetails/?id=2123293748)
 * [18Ardennes | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2214705110)
 * [18Chesapeake | ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2073469403)
 * [18CLE | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2203122896)
@@ -58,7 +58,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1817WO | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2123637818)
 * [1822 (with scenarios) | watshisname](https://steamcommunity.com/sharedfiles/filedetails/?id=2118474210)
 * [1822CA | Zee Germans, Dimikosta, watshisname08](https://steamcommunity.com/sharedfiles/filedetails/?id=2298286479)
-* [1822MX | Dxpenguinman](https://steamcommunity.com/sharedfiles/filedetails/?id=2120755787)
+* [1822MX | Dxpenguinman, watshisname08](https://steamcommunity.com/sharedfiles/filedetails/?id=2120755787)
 * [1824 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2073240190)
 * [1825 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2131852459)
 * [1830 | Breich](https://steamcommunity.com/sharedfiles/filedetails/?id=1529720431)
