@@ -69,6 +69,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1836jr (1830 rules) | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1866847190)
 * [1836jr (1856 rules) | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2116216336) 
 * [1837 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2228563594)
+* [1840: Vienna Tramways | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2310517209)
 * [1841 (inc. Lite) | l33twash0r](https://steamcommunity.com/sharedfiles/filedetails/?id=2129263212)
 * [1842 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2234938709)
 * [1843 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2208245356)
