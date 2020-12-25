@@ -27,7 +27,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Lilliput | GC2, Mortis316uk, KainCD](https://steamcommunity.com/sharedfiles/filedetails/?id=2226710513)
 * [18 Los Angeles | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129850735)
 * [18Man (playtest) | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2240592940)
-* [18Mag | GC2] (https://steamcommunity.com/sharedfiles/filedetails/?id=2330407194)
+* [18Mag | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2330407194)
 * [18Mag for Two | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2334620174)
 * [18MEX | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
 * [18MS 2nd Ed.(messy but playable) | Anonymous](https://steamcommunity.com/sharedfiles/filedetails/?id=2222778582)
