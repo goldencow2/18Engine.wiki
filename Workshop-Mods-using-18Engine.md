@@ -24,6 +24,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18JP-T | Dimikosta, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2210635510)
 * [18JR | Dr. Bear Sex](https://steamcommunity.com/sharedfiles/filedetails/?id=2252143516)
 * [18KA | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2254961466)
+* [18KAmini | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2336916626)
 * [18Lilliput | GC2, Mortis316uk, KainCD](https://steamcommunity.com/sharedfiles/filedetails/?id=2226710513)
 * [18 Los Angeles | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129850735)
 * [18Man (playtest) | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2240592940)
