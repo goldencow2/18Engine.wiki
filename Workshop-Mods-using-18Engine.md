@@ -102,6 +102,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1889 | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2076921353)
 * [1890 | Rei, Neosamurai, watshisname08](https://steamcommunity.com/sharedfiles/filedetails/?id=2321463737)
 * [1891 | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2137401706)
+* [1893: Cologne | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2440394464)
 * [1895 Namibia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2216888834)
 * [1899+1 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2132982170)
 * [2038 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1971863533)
