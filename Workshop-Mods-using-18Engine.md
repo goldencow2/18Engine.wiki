@@ -5,6 +5,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1761 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2252827569)
 * [18Africa | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2023830261)
 * [18AL | watshisname08](https://steamcommunity.com/sharedfiles/filedetails/?id=2123293748)
+* [18BL | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2445741774)
 * [18Ardennes | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2214705110)
 * [18Chesapeake | ThePymonster](https://steamcommunity.com/sharedfiles/filedetails/?id=2073469403)
 * [18CLE | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2203122896)
