@@ -93,6 +93,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1865: Sardinia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2197509174)
 * [1867 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1871425434)
 * [1868 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2212467138)
+* [1869: USA West | GC2, Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2499535134)
 * [1870 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1893986324)
 * [1879 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1878327136)
 * [1880 | Rei](https://steamcommunity.com/sharedfiles/filedetails/?id=2193891832)
