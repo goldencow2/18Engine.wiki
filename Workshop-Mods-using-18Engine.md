@@ -83,6 +83,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [1843 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2208245356)
 * [1844 | GC2, Breich](https://steamcommunity.com/sharedfiles/filedetails/?id=2217934648)
 * [1846 | JR.Langer, GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2129263212)
+* [1847: Pfalze AE | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2505081691)
 * [1848 Australia | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126627246)
 * [1850 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2436639867)
 * [1854 | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2085119397)
