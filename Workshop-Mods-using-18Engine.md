@@ -117,6 +117,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [East Asia Expansion | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2148963941)
 * [Harzbahn 1873 | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2126676446)
 * [Poseidon | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2091279427)
+* [Rolling Stock | GuerricS](https://steamcommunity.com/sharedfiles/filedetails/?id=2477194332)
 * [Steam over Holland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1851948050)
 * [Ur: 1830 BC | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2076657771)
 
