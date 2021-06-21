@@ -33,6 +33,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Mag | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2330407194)
 * [18Mag for Two | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2334620174)
 * [18MEX | Spookie](https://steamcommunity.com/sharedfiles/filedetails/?id=2072426492)
+* [18MM | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2523271287)
 * [18MS 2nd Ed.(messy but playable) | Anonymous](https://steamcommunity.com/sharedfiles/filedetails/?id=2222778582)
 * [18NC | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2204621311)
 * [18NEB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1879122116)
