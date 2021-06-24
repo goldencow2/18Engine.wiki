@@ -39,7 +39,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18NEB | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1879122116)
 * [18NewEngland | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2126672508)
 * [18NK | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2217717772)
-* [18NL | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1960220642)
+* [18NL | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2526169104)
 * [18NY | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=2075494524)
 * [18OE | GC2, Shazzner](https://steamcommunity.com/sharedfiles/filedetails/?id=2243324549)
 * [18OE Scenarios | GC2, Shazzner](https://steamcommunity.com/workshop/filedetails/?id=2256923642)
