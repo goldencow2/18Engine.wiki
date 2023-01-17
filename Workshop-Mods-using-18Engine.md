@@ -53,6 +53,7 @@ If you're considering 18Engine for your own projects, these might also serve as 
 * [18Ruhr | GC2](https://steamcommunity.com/sharedfiles/filedetails/?id=2169402774)
 * [18Scan | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1888950061)
 * [18SS | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2212756236)
+* [18Svea | tempmatning, Shazzner](https://steamcommunity.com/sharedfiles/filedetails/?id=2919615319)
 * [18SY (Generalization) | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2147598727)
 * [18SY (Original) | ventusignus](https://steamcommunity.com/sharedfiles/filedetails/?id=2159263927)
 * [18TE | Dimikosta](https://steamcommunity.com/sharedfiles/filedetails/?id=1951757703)
